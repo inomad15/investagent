@@ -1,0 +1,10 @@
+{
+    "pythonVersion": "3.9",
+    "pythonPlatform": "Windows",
+    "venvPath": "",
+    "extraPaths": [
+        "C:/Users/a/AppData/Local/Programs/Python/Python39/lib/site-packages"
+    ],
+    "reportMissingImports": false,
+    "reportMissingModuleSource": false
+}
